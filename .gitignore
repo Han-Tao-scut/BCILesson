@@ -1,0 +1,10 @@
+# 忽略整个脑电数据集文件夹（不管是 mat 还是 raw，全部封杀）
+bci_data/
+
+# 忽略所有 7z 压缩包和 mat 矩阵文件（双重保险）
+*.7z
+*.mat
+
+# 忽略训练出的所有模型权重
+results/eegnet_models/
+*.pt
