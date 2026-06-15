@@ -1,0 +1,2 @@
+window,n_seeds,seeds,train_acc_mean,train_acc_std,val_acc_mean,val_acc_std,test_acc_mean,test_acc_std,test_acc_min,test_acc_max,best_epoch_mean,best_epoch_std
+1.0,5,"7,21,42,84,168",0.6101428571428572,0.005498724341859197,0.5928571428571427,0.004315373561998057,0.564,0.006954663682650314,0.5535714285714286,0.5707142857142857,92.8,2.489979919597747

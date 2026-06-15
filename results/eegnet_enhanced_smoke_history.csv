@@ -1,0 +1,2 @@
+window,epoch,train_loss,train_acc,val_loss,val_acc,lr
+1.0,1,3.7299002170562745,0.01875,3.690167284011841,0.0125,0.001

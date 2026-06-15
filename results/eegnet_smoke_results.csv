@@ -1,0 +1,2 @@
+window,n_subjects,train_trials,val_trials,test_trials,best_epoch,train_loss,train_acc,val_loss,val_acc,test_loss,test_acc,parameters,device
+1.0,2,320,80,80,1,3.6911381006240847,0.03125,3.690113162994385,0.0125,3.6893929481506347,0.0125,5768,cuda

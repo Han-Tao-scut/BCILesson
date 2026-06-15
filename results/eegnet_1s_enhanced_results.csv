@@ -1,0 +1,2 @@
+window,n_subjects,train_trials,val_trials,test_trials,best_epoch,train_loss,train_acc,val_loss,val_acc,test_loss,test_acc,parameters,device,weight_decay,label_smoothing,lr_scheduler,lr_factor,lr_patience
+1.0,35,5600,1400,1400,89,1.8434206329073224,0.6075,1.9087729331425258,0.5907142857142857,1.9547008514404296,0.5571428571428572,5768,cuda,0.0001,0.05,plateau,0.5,8
